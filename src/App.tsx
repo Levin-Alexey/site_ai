@@ -6,7 +6,7 @@ import Solution from './components/sections/Solution';
 import Capabilities from './components/sections/Capabilities';
 import UseCases from './components/sections/UseCases';
 import Architecture from './components/sections/Architecture';
-import ContactForm from './components/ContactForm';
+import ContactOptions from './components/sections/ContactOptions';
 import FinalCTA from './components/sections/FinalCTA';
 import Footer from './components/sections/Footer';
 import PriceList from './components/PriceList';
@@ -26,7 +26,7 @@ export default function App() {
       <Capabilities />
       <Architecture />
       <UseCases />
-      <ContactForm />
+      <ContactOptions />
       <FinalCTA />
       <Footer />
     </div>
