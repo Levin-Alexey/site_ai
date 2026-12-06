@@ -20,11 +20,9 @@ export default function ContactOptions() {
   return (
     <section
       id="contact"
-      className="relative isolate overflow-hidden bg-[linear-gradient(180deg,#f5edf3_0%,#edf4f7_36%,#e8f2f6_70%,#e8ddc8_100%)] py-24 sm:py-28 lg:py-32"
+      className="site-pattern-background relative isolate overflow-hidden py-24 sm:py-28 lg:py-32"
     >
-      <div className="section-fade-top fade-rose" />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_10%_12%,rgba(255,255,255,0.46),transparent_34%),radial-gradient(circle_at_88%_20%,rgba(194,226,249,0.24),transparent_42%),radial-gradient(circle_at_80%_84%,rgba(244,214,230,0.22),transparent_46%)]" />
-      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(15,23,42,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(15,23,42,0.035)_1px,transparent_1px)] bg-[size:40px_40px] [mask-image:radial-gradient(ellipse_88%_72%_at_50%_44%,#000_62%,transparent_100%)]" />
+      <div className="site-pattern-grid" aria-hidden="true" />
       <div className="section-fade-bottom fade-sand" />
 
       <div className="site-shell relative z-10">
