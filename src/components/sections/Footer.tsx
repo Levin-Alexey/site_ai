@@ -37,7 +37,7 @@ export default function Footer() {
               >
                 <img src="/files/freelance_logo/fl.png" alt="FL.ru" className="h-full w-full object-contain" loading="lazy" decoding="async" />
               </a>
-              <a
+              {/* <a
                 href="https://profi.ru/profile/LevinAM14"
                 target="_blank"
                 rel="noreferrer"
@@ -45,7 +45,7 @@ export default function Footer() {
                 className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg transition-transform duration-200 hover:scale-105 sm:h-14 sm:w-14"
               >
                 <img src="/files/freelance_logo/profi.png" alt="Profi.ru" className="h-full w-full object-contain" loading="lazy" decoding="async" />
-              </a>
+              </a> */}
             </div>
             {/* <a href="/price-list" className="mt-5 block text-center text-sm font-semibold text-slate-900 underline underline-offset-4">
               Прайс-лист
