@@ -59,9 +59,7 @@ export default function Process() {
   ];
 
   return (
-    <section className="site-pattern-background -mt-px pt-[calc(7rem+1px)] pb-28 relative isolate overflow-hidden">
-      <div className="site-pattern-grid" aria-hidden="true"></div>
-      <div className="site-pattern-transition" aria-hidden="true"></div>
+    <section className="-mt-px pt-[calc(7rem+1px)] pb-28 relative isolate overflow-hidden">
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle

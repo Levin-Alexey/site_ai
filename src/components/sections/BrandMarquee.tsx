@@ -4,8 +4,7 @@ const logos = logoUrls;
 
 export default function BrandMarquee() {
   return (
-    <section className="site-pattern-background relative isolate overflow-hidden">
-      <div className="site-pattern-grid" aria-hidden="true"></div>
+    <section className="relative isolate overflow-hidden">
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3 sm:py-3.5">
         <div className="relative overflow-hidden rounded-[1.35rem] border border-white/55 bg-white/52 backdrop-blur-md shadow-[0_12px_28px_rgba(15,23,42,0.055)]">

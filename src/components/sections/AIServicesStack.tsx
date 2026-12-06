@@ -131,9 +131,7 @@ export default function AIServicesStack() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="ai-scroll-section site-pattern-background" id="solutions">
-      <div className="site-pattern-grid" aria-hidden="true"></div>
-      <div className="site-pattern-transition" aria-hidden="true"></div>
+    <section ref={sectionRef} className="ai-scroll-section" id="solutions">
       <div className="ai-scroll-inner">
         <header className="ai-scroll-header">
           <div className="ai-scroll-actions">

@@ -47,11 +47,8 @@ export default function Capabilities() {
   return (
     <section
       id="capabilities"
-      className="site-pattern-background relative isolate overflow-hidden py-24 sm:py-28 lg:py-32"
+      className="relative isolate overflow-hidden py-24 sm:py-28 lg:py-32"
     >
-      <div className="site-pattern-grid" aria-hidden="true"></div>
-      <div className="site-pattern-transition" aria-hidden="true"></div>
-
       <div className="site-shell relative z-10">
         <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14 md:mb-20">
           <h2 className="text-[clamp(1.8rem,6.4vw,2.7rem)] font-black text-slate-900 tracking-tight leading-[1.1] sm:text-4xl md:text-5xl lg:text-6xl">Спектр модулей агента и бота</h2>

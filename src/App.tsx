@@ -17,7 +17,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 font-sans text-slate-900 selection:bg-blue-500/30 selection:text-blue-900 scroll-smooth">
+    <div className="site-pattern-background min-h-screen font-sans text-slate-900 selection:bg-blue-500/30 selection:text-blue-900 scroll-smooth">
       <Navbar />
       <Hero />
       <BrandMarquee />

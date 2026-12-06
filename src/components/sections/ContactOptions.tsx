@@ -20,9 +20,8 @@ export default function ContactOptions() {
   return (
     <section
       id="contact"
-      className="site-pattern-background relative isolate overflow-hidden py-24 sm:py-28 lg:py-32"
+      className="relative isolate overflow-hidden py-24 sm:py-28 lg:py-32"
     >
-      <div className="site-pattern-grid" aria-hidden="true" />
       <div className="section-fade-bottom fade-sand" />
 
       <div className="site-shell relative z-10">

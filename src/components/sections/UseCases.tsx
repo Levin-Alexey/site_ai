@@ -69,10 +69,7 @@ const cases = [
 
 export default function UseCases() {
   return (
-    <section id="industries" className="site-pattern-background relative isolate overflow-hidden py-24 sm:py-28 lg:py-32">
-      <div className="site-pattern-grid" aria-hidden="true"></div>
-      <div className="site-pattern-transition" aria-hidden="true"></div>
-
+    <section id="industries" className="relative isolate overflow-hidden py-24 sm:py-28 lg:py-32">
       <div className="site-shell">
         <div className="mb-16 md:mb-24 flex flex-col gap-4 relative z-10 items-center text-center">
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.1]">Решения под разные индустрии</h2>

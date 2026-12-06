@@ -6,11 +6,6 @@ const f4 = '/files/fases/f4.png';
 export default function BusinessProblems() {
   return (
     <section className="ai-problems-section" id="business-problems">
-      <div className="ai-problems-grid-overlay" aria-hidden="true"></div>
-      <div className="ai-problems-bg-orb" aria-hidden="true"></div>
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[1] h-40 bg-[linear-gradient(180deg,rgba(224,213,187,0)_0%,rgba(231,220,195,0.78)_62%,#e7dcc3_100%)]"></div>
-      <div className="pointer-events-none absolute -bottom-16 left-[12%] z-[1] h-44 w-44 rounded-full bg-[rgba(168,142,85,0.20)] blur-3xl"></div>
-      <div className="pointer-events-none absolute -bottom-20 right-[9%] z-[1] h-52 w-52 rounded-full bg-[rgba(63,146,251,0.14)] blur-3xl"></div>
       <div className="ai-problems-container">
         <div className="ai-problems-header">
           <h2 className="ai-problems-title">ИИ устраняет узкие места, которые мешают бизнесу расти</h2>

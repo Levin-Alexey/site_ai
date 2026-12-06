@@ -207,11 +207,8 @@ export default function Architecture() {
     <>
       <section
         id="projects"
-        className="site-pattern-background relative isolate overflow-hidden py-24 sm:py-28 lg:py-32"
+        className="relative isolate overflow-hidden py-24 sm:py-28 lg:py-32"
       >
-        <div className="site-pattern-grid" aria-hidden="true"></div>
-        <div className="site-pattern-transition" aria-hidden="true"></div>
-
         <div id="portfolio" className="site-shell relative z-10">
           <div className="mx-auto mb-14 max-w-3xl text-center md:mb-20">
             <h2 className="mt-5 text-4xl font-black leading-[1.1] tracking-tight text-slate-900 md:text-5xl lg:text-6xl">
