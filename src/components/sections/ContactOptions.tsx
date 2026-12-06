@@ -1,5 +1,6 @@
 import { Mail, Send } from 'lucide-react';
 import { motion } from 'motion/react';
+import ContactForm from '../ContactForm';
 
 const contacts = [
   {
@@ -32,6 +33,10 @@ export default function ContactOptions() {
           <h2 className="text-4xl font-black leading-[1.1] tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
             Рассчитать стоимость проекта
           </h2>
+
+          <div className="mx-auto mt-10 max-w-3xl">
+            <ContactForm />
+          </div>
 
           <div className="mx-auto mt-10 grid max-w-3xl gap-5 sm:grid-cols-2 sm:gap-6">
             {contacts.map(({ label, href, Icon, accent }, index) => (

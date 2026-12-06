@@ -1,9 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Check, SendHorizontal } from 'lucide-react';
-import { SectionTitle } from './ui/SectionTitle';
-const contactSectionBg = '/files/bg/Global-Agent-Customer-logo-grid-background-Version-3.webp';
-const contactSectionBaseBg = '/files/bg/Education_Salesforce-for-Education_Marquee-Background_Version-1.webp';
 
 export default function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
@@ -16,7 +13,7 @@ export default function ContactForm() {
   });
   const [selectedFeatures, setSelectedFeatures] = useState<string[]>([]);
 
-  const N8N_WEBHOOK_URL = 'https://hooks.neuronai.pro/hooks/site-main?secret=WEBHOOK_SECRET';
+  const N8N_WEBHOOK_URL = 'https://functions.yandexcloud.net/d4elq26r01ld467o1v63?secret=WEBHOOK_SECRET';
 
   const features = [
     { id: 'rag', label: 'Умная база знаний' },
@@ -55,7 +52,7 @@ export default function ContactForm() {
       setSelectedFeatures([]);
       setTimeout(() => setSubmitted(false), 4000);
     } catch (error) {
-      console.error('Failed to submit form to n8n webhook', error);
+      console.error('Failed to submit contact form', error);
       setSubmitError('Не удалось отправить форму. Попробуйте еще раз.');
     } finally {
       setIsSubmitting(false);
@@ -71,30 +68,11 @@ export default function ContactForm() {
   };
 
   return (
-    <section
-      id="contact"
-      className="relative overflow-hidden py-24 sm:py-28 lg:py-32 bg-slate-50"
-      style={{
-        backgroundImage: `url(${contactSectionBg}), url(${contactSectionBaseBg}), url(${contactSectionBaseBg})`,
-        backgroundSize: '100% 45%, 100% 120%, 100% 120%',
-        backgroundRepeat: 'no-repeat, no-repeat, no-repeat',
-        backgroundPosition: 'center center, center 330%, center bottom',
-      }}
-    >
-      <div className="section-fade-top fade-rose"></div>
-      <div className="section-fade-bottom fade-sand"></div>
-      <div className="site-shell max-w-4xl">
-        <SectionTitle
-          title="Рассчитать стоимость проекта"
-          subtitle="Заполните форму, и мы свяжемся с вами для обсуждения задач и оценки бюджета."
-          className="mb-12 md:mb-16"
-        />
-
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="bg-white rounded-3xl p-8 md:p-12 shadow-xl shadow-slate-200/50 border border-slate-100"
+          className="text-left bg-white/80 rounded-3xl p-6 sm:p-8 md:p-12 shadow-xl shadow-slate-200/50 border border-white/80 backdrop-blur-xl"
         >
           {submitted ? (
             <div className="flex flex-col items-center justify-center py-12 text-center animate-in fade-in duration-500">
@@ -180,7 +158,5 @@ export default function ContactForm() {
             </form>
           )}
         </motion.div>
-      </div>
-    </section>
   );
 }

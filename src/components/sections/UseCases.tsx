@@ -46,7 +46,7 @@ const cases = [
   },
   {
     id: 'pro-services',
-    title: 'Профессиональные услуги',
+    title: 'Услуги',
     description: 'Квалификация обращений, первичный брифинг и подготовка клиента до подключения эксперта.',
     icon: iconProServices,
     iconScale: 'scale-[0.97]',
