@@ -1,11 +1,15 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { motion } from 'motion/react';
-import { Check, SendHorizontal } from 'lucide-react';
+import { Check, SendHorizontal, X } from 'lucide-react';
+import privacyPolicy from '../data/privacy-policy.txt?raw';
+import personalDataConsent from '../data/personal-data-consent.txt?raw';
 
 export default function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  const [documentTitle, setDocumentTitle] = useState('');
+  const documentDialog = useRef<HTMLDialogElement>(null);
   const [formData, setFormData] = useState({
     name: '',
     contactInfo: '',
@@ -65,6 +69,11 @@ export default function ContactForm() {
         ? prev.filter((id) => id !== featureId)
         : [...prev, featureId]
     );
+  };
+
+  const openDocument = (title: string) => {
+    setDocumentTitle(title);
+    documentDialog.current?.showModal();
   };
 
   return (
@@ -155,8 +164,48 @@ export default function ContactForm() {
               <p className="text-xs text-center text-slate-500">
                 Примерное время ответа: 2 часа в рабочее время.
               </p>
+              <p className="text-xs text-center leading-relaxed text-slate-500">
+                Отправляя форму и сообщение, Вы соглашаетесь с{' '}
+                <button
+                  type="button"
+                  className="text-indigo-700 underline underline-offset-2 hover:text-indigo-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                  onClick={() => openDocument('Политика обработки персональных данных')}
+                >
+                  Политикой обработки персональных данных
+                </button>
+                {' '}и{' '}
+                <button
+                  type="button"
+                  className="text-indigo-700 underline underline-offset-2 hover:text-indigo-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                  onClick={() => openDocument('Согласие на обработку персональных данных')}
+                >
+                  Согласием на обработку персональных данных
+                </button>.
+              </p>
             </form>
           )}
+          <dialog
+            ref={documentDialog}
+            aria-labelledby="contact-document-title"
+            className="m-auto max-h-[85vh] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-3xl border border-white/80 bg-white p-6 text-slate-900 shadow-2xl backdrop:bg-slate-950/60 sm:p-8"
+          >
+            <div className="flex items-start justify-between gap-4">
+              <h3 id="contact-document-title" className="text-xl font-bold sm:text-2xl">{documentTitle}</h3>
+              <button
+                type="button"
+                aria-label="Закрыть"
+                className="shrink-0 rounded-full p-2 text-slate-600 hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600"
+                onClick={() => documentDialog.current?.close()}
+              >
+                <X size={20} aria-hidden="true" />
+              </button>
+            </div>
+            <p className="mt-6 whitespace-pre-wrap leading-relaxed text-slate-600">
+              {documentTitle === 'Политика обработки персональных данных'
+                ? privacyPolicy
+                : personalDataConsent}
+            </p>
+          </dialog>
         </motion.div>
   );
 }
