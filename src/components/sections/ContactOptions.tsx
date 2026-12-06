@@ -22,8 +22,6 @@ export default function ContactOptions() {
       id="contact"
       className="relative isolate overflow-hidden py-24 sm:py-28 lg:py-32"
     >
-      <div className="section-fade-bottom fade-sand" />
-
       <div className="site-shell relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 18 }}

@@ -5,19 +5,14 @@ export default function FinalCTA() {
   const goldBg = '/files/bg/gold.avif';
 
   return (
-    <section
-      className="relative overflow-hidden py-24 sm:py-28 lg:py-32"
-      style={{
-        backgroundColor: '#e0d5bb',
-        backgroundImage: `url(${goldBg})`,
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        backgroundRepeat: 'no-repeat',
-      }}
-    >
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.08)_0,transparent_100%)] mix-blend-overlay pointer-events-none"></div>
-      <div className="section-fade-top fade-sand"></div>
-      <div className="section-fade-bottom fade-gold fade-soft"></div>
+    <section className="relative isolate overflow-hidden py-24 sm:py-28 lg:py-32">
+      <div
+        className="final-cta-background pointer-events-none absolute inset-0"
+        style={{ backgroundImage: `url(${goldBg})` }}
+        aria-hidden="true"
+      >
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.08)_0,transparent_100%)] mix-blend-overlay"></div>
+      </div>
       <div className="pointer-events-none absolute -top-12 left-[10%] z-[1] h-36 w-36 rounded-full bg-[rgba(168,142,85,0.18)] blur-3xl"></div>
       <div className="pointer-events-none absolute -bottom-16 right-[12%] z-[1] h-44 w-44 rounded-full bg-[rgba(140,112,61,0.16)] blur-3xl"></div>
 

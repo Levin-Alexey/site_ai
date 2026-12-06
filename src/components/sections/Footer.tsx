@@ -3,8 +3,8 @@ const footerBg = '/files/bg/68015b04a2bc285f1bc99809_footer-bg.webp';
 
 export default function Footer() {
   return (
-    <footer id="footer" className="relative isolate overflow-hidden bg-slate-50 pt-20 pb-10 sm:pt-24">
-      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+    <footer id="footer" className="relative isolate overflow-hidden pt-20 pb-10 sm:pt-24">
+      <div className="footer-background absolute inset-0 z-0 pointer-events-none overflow-hidden bg-slate-50">
         <img
           src={footerBg}
           alt=""
@@ -13,8 +13,6 @@ export default function Footer() {
         <div className="absolute inset-0 bg-white/20" />
         <div className="absolute inset-0 opacity-100 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:14px_24px] [mask-image:radial-gradient(ellipse_80%_65%_at_50%_50%,#000_70%,transparent_100%)]" />
       </div>
-
-      <div className="section-fade-top fade-gold fade-soft"></div>
 
       <div className="site-shell relative z-10">
         <div className="grid gap-6 md:grid-cols-4 mb-16">

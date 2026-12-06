@@ -233,6 +233,20 @@ body,
   background-repeat: repeat, repeat, no-repeat;
 }
 
+.final-cta-background {
+  background-color: #e0d5bb;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  mask-image: linear-gradient(to bottom, transparent, #000 7rem, #000 calc(100% - 7rem), transparent);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 7rem, #000 calc(100% - 7rem), transparent);
+}
+
+.footer-background {
+  mask-image: linear-gradient(to bottom, transparent, #000 7rem);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 7rem);
+}
+
 .ai-problems-section {
   position: relative;
   width: 100%;
