@@ -32,7 +32,7 @@ export default function FinalCTA() {
           viewport={{ once: true }}
           transition={{ delay: 0.1 }}
         >
-          <Button variant="outline" size="xl" href="#contact" className="border-none bg-[#2f2414] font-bold uppercase tracking-wide text-[#f5ecda] hover:bg-[#3a2d1a] hover:text-white">
+          <Button variant="outline" size="xl" href="#contact" className="cta-animated-btn border-none bg-[#2f2414] font-bold uppercase tracking-wide text-[#f5ecda] hover:bg-[#3a2d1a] hover:text-white">
             Оставить заявку
           </Button>
         </motion.div>
