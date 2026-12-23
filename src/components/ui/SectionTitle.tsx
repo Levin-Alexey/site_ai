@@ -1,16 +1,18 @@
 import React from 'react';
 import { cn } from '../../lib/utils';
 import { motion } from 'motion/react';
+import { SectionPills } from './SectionPills';
 
 interface SectionTitleProps {
   badge?: string;
+  pills?: string[];
   title: string | React.ReactNode;
   subtitle?: string | React.ReactNode;
   alignment?: 'left' | 'center';
   className?: string;
 }
 
-export function SectionTitle({ badge, title, subtitle, alignment = 'center', className }: SectionTitleProps) {
+export function SectionTitle({ badge, pills, title, subtitle, alignment = 'center', className }: SectionTitleProps) {
   return (
     <div className={cn("mb-14 md:mb-20 flex flex-col gap-4 relative z-10", alignment === 'center' ? 'items-center text-center' : 'items-start text-left', className)}>
       {badge && (
@@ -23,6 +25,8 @@ export function SectionTitle({ badge, title, subtitle, alignment = 'center', cla
           {badge}
         </motion.div>
       )}
+
+      {pills && <SectionPills items={pills} />}
 
       <motion.h2
         initial={{ opacity: 0, y: 15 }}

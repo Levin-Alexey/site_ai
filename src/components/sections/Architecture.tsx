@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { SectionPills } from '../ui/SectionPills';
 import { motion } from 'motion/react';
 const projectPreviewMp2 = '/files/portfolio/mp2.webp';
 const projectPreviewIm = '/files/portfolio/im.webp';
@@ -211,10 +212,11 @@ export default function Architecture() {
       >
         <div id="portfolio" className="site-shell relative z-10">
           <div className="mx-auto mb-14 max-w-3xl text-center md:mb-20">
-            <h2 className="mt-5 text-4xl font-black leading-[1.1] tracking-tight text-slate-900 md:text-5xl lg:text-6xl">
+            <SectionPills items={['Portfolio', 'Кейсы']} />
+            <h2 className="section-heading mt-5 text-slate-900">
               Наше портфолио проектов
             </h2>
-            <p className="mx-auto mt-4 max-w-3xl text-lg font-medium leading-relaxed text-slate-600 md:text-xl">
+            <p className="mx-auto mt-4 max-w-3xl text-[clamp(0.95rem,3.8vw,1.12rem)] font-medium leading-relaxed text-slate-500">
               Внедрение AI-агентов в бизнес-процессы.
             </p>
           </div>

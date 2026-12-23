@@ -1,3 +1,5 @@
+import { SectionPills } from '../ui/SectionPills';
+
 const f1 = '/files/fases/f1.png';
 const f2 = '/files/fases/f2.png';
 const f3 = '/files/fases/f3.png';
@@ -8,6 +10,7 @@ export default function BusinessProblems() {
     <section className="ai-problems-section" id="business-problems">
       <div className="ai-problems-container">
         <div className="ai-problems-header">
+          <SectionPills items={['Pain Points', 'Решения']} />
           <h2 className="ai-problems-title">ИИ устраняет узкие места, которые мешают бизнесу расти</h2>
 
           <p className="ai-problems-subtitle">

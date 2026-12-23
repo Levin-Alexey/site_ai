@@ -21,7 +21,7 @@ export default function FinalCTA() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="cta-display mb-8 text-4xl font-black leading-tight tracking-tight text-[#2f2414] md:text-5xl lg:text-5xl"
+          className="cta-display section-heading mb-8 text-[#2f2414]"
         >
           Запустите AI-агента, который будет работать на ваш бизнес каждый день
         </motion.h2>

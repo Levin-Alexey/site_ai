@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { SectionPills } from '../ui/SectionPills';
 const iconEducation = '/files/icons/icon-ind-education.svg';
 const iconProServices = '/files/icons/icon-ind-pro-services.svg';
 const iconRetail = '/files/icons/icon-ind-retail.svg';
@@ -72,8 +73,9 @@ export default function UseCases() {
     <section id="industries" className="relative isolate overflow-hidden py-24 sm:py-28 lg:py-32">
       <div className="site-shell">
         <div className="mb-16 md:mb-24 flex flex-col gap-4 relative z-10 items-center text-center">
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.1]">Решения под разные индустрии</h2>
-          <div className="text-lg md:text-xl text-slate-500 font-medium leading-relaxed max-w-3xl mx-auto">
+          <SectionPills items={['Industries', 'Отрасли']} />
+          <h2 className="section-heading text-slate-900">Решения под разные индустрии</h2>
+          <div className="mt-4 text-[clamp(0.95rem,3.8vw,1.12rem)] font-medium leading-relaxed text-slate-500 max-w-3xl mx-auto">
             Наш AI-агент адаптируется под тональность (Tone of Voice) вашего бренда и специфику бизнес-процессов отрасли.
           </div>
         </div>
@@ -86,7 +88,7 @@ export default function UseCases() {
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.05, duration: 0.34 }}
-              className="group relative flex min-h-[300px] flex-col overflow-hidden rounded-[18px] border border-white/14 bg-[linear-gradient(145deg,#6323da_0%,#7640e6_34%,#9a69ef_100%)] px-5 py-7 text-white shadow-[0_14px_34px_rgba(72,28,145,0.30),inset_0_1px_0_rgba(255,255,255,0.18)] transition-all duration-300 hover:-translate-y-1 hover:border-white/22 hover:shadow-[0_20px_42px_rgba(72,28,145,0.34),inset_0_1px_0_rgba(255,255,255,0.22)] xl:min-h-[316px]"
+              className="group relative flex min-h-[300px] flex-col overflow-hidden rounded-[18px] border border-white/14 bg-[linear-gradient(145deg,#4663ab_0%,#5170c0_38%,#7a93d4_100%)] px-5 py-7 text-white shadow-[0_14px_34px_rgba(37,66,140,0.30),inset_0_1px_0_rgba(255,255,255,0.18)] transition-all duration-300 hover:-translate-y-1 hover:border-white/22 hover:shadow-[0_20px_42px_rgba(37,66,140,0.34),inset_0_1px_0_rgba(255,255,255,0.22)] xl:min-h-[316px]"
             >
               <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_12%_12%,rgba(255,255,255,0.20),transparent_34%),radial-gradient(circle_at_82%_18%,rgba(255,255,255,0.12),transparent_34%),linear-gradient(180deg,rgba(255,255,255,0.08)_0%,transparent_28%)]"></div>
               <div className="pointer-events-none absolute -top-16 -right-16 h-40 w-40 rounded-full bg-white/10 blur-3xl transition-transform duration-500 group-hover:scale-110"></div>

@@ -286,37 +286,52 @@ body,
 
 .ai-problems-title {
   margin: 0;
-  color: #101827;
-  font-size: clamp(2.25rem, 4.2vw, 3.75rem);
-  line-height: 1.1;
+  color: var(--color-slate-900);
+  font-size: clamp(1.82rem, 6.4vw, 2.7rem);
+  line-height: 1.08;
+  font-weight: 900;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 640px) {
+  .section-heading,
+  .ai-problems-title {
+    font-size: clamp(2rem, 3.2vw, 3rem);
+  }
+}
+
+.section-heading {
+  font-size: clamp(1.82rem, 6.4vw, 2.7rem);
+  line-height: 1.08;
   font-weight: 900;
   letter-spacing: -0.025em;
 }
 
 .ai-problems-subtitle {
-  max-width: 670px;
-  margin: 22px auto 0;
-  color: rgba(17, 24, 39, 0.72);
-  font-size: clamp(1.125rem, 1.8vw, 1.25rem);
-  line-height: 1.6;
+  max-width: 48rem;
+  margin: 16px auto 0;
+  color: var(--color-slate-500);
+  font-size: clamp(0.95rem, 3.8vw, 1.12rem);
+  line-height: 1.625;
   font-weight: 500;
   letter-spacing: 0;
 }
 
 .ai-problems-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 34px;
-  max-width: 1080px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  align-items: stretch;
+  max-width: 1180px;
   margin: 0 auto;
 }
 
 .ai-problem-card {
   position: relative;
-  display: grid;
-  grid-template-columns: 44% 1fr;
-  gap: 34px;
-  min-height: 342px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
   padding: 14px;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.86);
@@ -344,22 +359,10 @@ body,
   box-shadow: 0 42px 90px rgba(18, 31, 31, 0.18), 0 14px 32px rgba(18, 31, 31, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.92);
 }
 
-.ai-problem-card.is-reverse {
-  grid-template-columns: 1fr 44%;
-}
-
-.ai-problem-card.is-reverse .ai-problem-image-wrap {
-  order: 2;
-}
-
-.ai-problem-card.is-reverse .ai-problem-content {
-  order: 1;
-  padding: 24px 0 24px 24px;
-}
-
 .ai-problem-image-wrap {
   position: relative;
-  min-height: 310px;
+  flex: none;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
   border-radius: 27px;
   background: linear-gradient(145deg, rgba(211, 198, 164, 0.95), rgba(184, 171, 136, 0.9));
@@ -395,10 +398,10 @@ body,
   position: relative;
   z-index: 2;
   display: flex;
+  flex: 1;
   flex-direction: column;
-  justify-content: center;
   min-width: 0;
-  padding: 24px 24px 24px 0;
+  padding: 22px 16px 16px;
 }
 
 .ai-problem-number {
@@ -416,11 +419,10 @@ body,
 }
 
 .ai-problem-name {
-  max-width: 620px;
   margin: 0 0 14px;
   color: #101827;
-  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
-  line-height: 1.08;
+  font-size: clamp(1.4rem, 2.1vw, 1.9rem);
+  line-height: 1.15;
   font-weight: 900;
   letter-spacing: -0.025em;
 }
@@ -436,8 +438,7 @@ body,
 }
 
 .ai-problem-description {
-  max-width: 620px;
-  margin: 0;
+  margin: 0 0 26px;
   color: rgba(17, 24, 39, 0.82);
   font-size: 1.05rem;
   line-height: 1.62;
@@ -452,7 +453,8 @@ body,
   width: fit-content;
   min-width: 190px;
   height: 50px;
-  margin-top: 28px;
+  margin-top: auto;
+  margin-bottom: 0;
   padding: 8px 28px;
   border: 2px solid rgba(255, 255, 255, 0.95);
   border-radius: 999px;
@@ -478,36 +480,31 @@ body,
 
 @media only screen and (max-width: 900px) {
   .ai-problems-grid {
+    grid-template-columns: 1fr;
     max-width: 680px;
     gap: 24px;
   }
 
   .ai-problem-card,
   .ai-problem-card.is-reverse {
-    grid-template-columns: 1fr;
-    gap: 18px;
-    min-height: auto;
+    gap: 8px;
+    height: auto;
     padding: 14px;
     border-radius: 28px;
   }
 
-  .ai-problem-card.is-reverse .ai-problem-image-wrap,
-  .ai-problem-card.is-reverse .ai-problem-content {
-    order: initial;
-  }
-
   .ai-problem-content,
   .ai-problem-card.is-reverse .ai-problem-content {
-    padding: 14px 12px 18px;
+    padding: 18px 12px 12px;
   }
 
   .ai-problem-image-wrap {
-    min-height: 360px;
+    min-height: 0;
     border-radius: 24px;
   }
 
   .ai-problem-name {
-    font-size: 38px;
+    font-size: 1.75rem;
   }
 
   .ai-problem-description {
@@ -522,14 +519,6 @@ body,
 
   .ai-problems-header {
     margin-bottom: 34px;
-  }
-
-  .ai-problems-title {
-    font-size: 2.25rem;
-  }
-
-  .ai-problems-subtitle {
-    font-size: 1rem;
   }
 
   .ai-problem-btn {
@@ -549,24 +538,18 @@ body,
   }
 
   .ai-problem-image-wrap {
-    min-height: 280px;
+    min-height: 0;
     border-radius: 20px;
   }
 
   .ai-problem-name {
-    font-size: 1.875rem;
+    font-size: 1.5rem;
     letter-spacing: -0.025em;
   }
 
   .ai-problem-description {
     font-size: 0.95rem;
     line-height: 1.55;
-  }
-}
-
-@media only screen and (max-width: 420px) {
-  .ai-problems-title {
-    font-size: 2rem;
   }
 }
 
@@ -641,19 +624,25 @@ body,
 
 .ai-scroll-header h2 {
   margin: 0;
-  color: #101827;
-  font-size: clamp(2.25rem, 4.6vw, 3.75rem);
+  color: var(--color-slate-900);
+  font-size: clamp(1.82rem, 6.4vw, 2.7rem);
   line-height: 1.08;
   letter-spacing: -0.025em;
   font-weight: 900;
 }
 
+@media (min-width: 640px) {
+  .ai-scroll-header h2 {
+    font-size: clamp(2rem, 3.2vw, 3rem);
+  }
+}
+
 .ai-scroll-header p {
-  max-width: 720px;
-  margin: 22px auto 0;
-  color: rgba(17, 24, 39, 0.72);
-  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
-  line-height: 1.6;
+  max-width: 48rem;
+  margin: 16px auto 0;
+  color: var(--color-slate-500);
+  font-size: clamp(0.95rem, 3.8vw, 1.12rem);
+  line-height: 1.625;
   font-weight: 500;
 }
 

@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { SectionPills } from '../ui/SectionPills';
 const icon1 = '/files/icons_m/augmentation-icon-1.png';
 const icon2 = '/files/icons_m/augmentation-icon-2.png';
 const icon3 = '/files/icons_m/augmentation-icon-3.png';
@@ -51,8 +52,9 @@ export default function Capabilities() {
     >
       <div className="site-shell relative z-10">
         <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14 md:mb-20">
-          <h2 className="text-[clamp(1.8rem,6.4vw,2.7rem)] font-black text-slate-900 tracking-tight leading-[1.1] sm:text-4xl md:text-5xl lg:text-6xl">Спектр модулей агента и бота</h2>
-          <p className="mx-auto mt-4 max-w-3xl text-[clamp(0.95rem,3.8vw,1.12rem)] font-medium leading-relaxed text-slate-600 sm:text-lg md:text-xl">
+          <SectionPills items={['AI Modules', 'Возможности']} />
+          <h2 className="section-heading text-slate-900">Спектр модулей агента и бота</h2>
+          <p className="mx-auto mt-4 max-w-3xl text-[clamp(0.95rem,3.8vw,1.12rem)] font-medium leading-relaxed text-slate-500">
             Инженерный подход позволяет выбрать только нужные модули и построить конфигурацию специально под ваши задачи.
           </p>
         </div>

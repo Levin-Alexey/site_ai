@@ -1,4 +1,5 @@
 import { Mail, Send } from 'lucide-react';
+import { SectionPills } from '../ui/SectionPills';
 import { motion } from 'motion/react';
 import ContactForm from '../ContactForm';
 
@@ -30,7 +31,8 @@ export default function ContactOptions() {
           viewport={{ once: true }}
           className="mx-auto max-w-4xl text-center"
         >
-          <h2 className="text-4xl font-black leading-[1.1] tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
+          <SectionPills items={['Contact', 'Расчет стоимости']} />
+          <h2 className="section-heading text-slate-900">
             Рассчитать стоимость проекта
           </h2>
 
