@@ -6,7 +6,7 @@ import ContactForm from '../ContactForm';
 const contacts = [
   {
     label: 'Написать на почту',
-    href: 'mailto:busines.levin@gmail.com',
+    href: 'mailto:levin@neuronai.pro',
     Icon: Mail,
     accent: 'from-[#3867d5] to-[#6548c7]',
   },
