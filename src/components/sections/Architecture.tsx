@@ -229,7 +229,7 @@ export default function Architecture() {
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
-                className="group relative overflow-hidden rounded-[22px] border border-white/82 bg-[linear-gradient(180deg,rgba(255,255,255,0.95),rgba(245,248,251,0.9))] shadow-[0_16px_36px_rgba(25,31,45,0.10),0_6px_18px_rgba(25,31,45,0.05),inset_0_1px_0_rgba(255,255,255,0.88)] transition-all duration-300 hover:-translate-y-1.5 hover:border-slate-200/95 hover:shadow-[0_24px_48px_rgba(25,31,45,0.14),0_8px_24px_rgba(25,31,45,0.08)]"
+                className="group relative overflow-hidden rounded-[22px] bg-[linear-gradient(180deg,rgba(255,255,255,0.95),rgba(245,248,251,0.9))] shadow-[0_16px_36px_rgba(25,31,45,0.10),0_6px_18px_rgba(25,31,45,0.05),inset_0_1px_0_rgba(255,255,255,0.88)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_24px_48px_rgba(25,31,45,0.14),0_8px_24px_rgba(25,31,45,0.08)]"
               >
                 <div className="relative h-52 overflow-hidden bg-[linear-gradient(135deg,#d7e7f2_0%,#e8f1f7_52%,#dce9f4_100%)]">
                   {card.image && (

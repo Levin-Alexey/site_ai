@@ -76,7 +76,7 @@ export default function Process() {
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.06 }}
-                className={`group relative flex min-h-0 flex-col overflow-hidden rounded-[22px] border border-white/78 bg-[linear-gradient(180deg,rgba(255,255,255,0.95),rgba(245,248,251,0.90))] px-5 pt-6 pb-5 shadow-[0_20px_44px_rgba(25,31,45,0.11),0_6px_18px_rgba(25,31,45,0.05),inset_0_1px_0_rgba(255,255,255,0.85)] transition-all duration-300 hover:-translate-y-1.5 hover:border-slate-200/95 hover:bg-white hover:shadow-[0_28px_58px_rgba(25,31,45,0.14),0_8px_22px_rgba(25,31,45,0.08)] sm:min-h-[500px] sm:rounded-[28px] sm:px-8 sm:pt-9 sm:pb-6 ${placement}`}
+                className={`group relative flex min-h-0 flex-col overflow-hidden rounded-[22px] border border-t-0 border-white/78 bg-[linear-gradient(180deg,rgba(255,255,255,0.95),rgba(245,248,251,0.90))] px-5 pt-6 pb-5 shadow-[0_20px_44px_rgba(25,31,45,0.11),0_6px_18px_rgba(25,31,45,0.05),inset_0_1px_0_rgba(255,255,255,0.85)] transition-all duration-300 hover:-translate-y-1.5 hover:border-slate-200/95 hover:bg-white hover:shadow-[0_28px_58px_rgba(25,31,45,0.14),0_8px_22px_rgba(25,31,45,0.08)] sm:min-h-[500px] sm:rounded-[28px] sm:px-8 sm:pt-9 sm:pb-6 ${placement}`}
               >
                 <div className={`pointer-events-none absolute inset-x-0 top-0 h-2 bg-gradient-to-r ${step.stripe}`}></div>
                 <div className="pointer-events-none absolute -right-10 -top-10 h-24 w-24 rounded-full bg-[radial-gradient(circle,rgba(159,211,245,0.34),transparent_68%)] blur-2xl transition-transform duration-500 group-hover:scale-110"></div>
