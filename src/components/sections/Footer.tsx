@@ -1,5 +1,10 @@
 import { siteConfig } from '../../data/site';
 const footerBg = '/files/bg/68015b04a2bc285f1bc99809_footer-bg.webp';
+const socialLinks = [
+  { name: 'Telegram', href: siteConfig.social.telegram, image: '/files/tg.png' },
+  { name: 'VK', href: siteConfig.social.vk, image: '/files/vk.png' },
+  { name: 'YouTube', href: siteConfig.social.youtube, image: '/files/yt.png' },
+];
 
 export default function Footer() {
   return (
@@ -15,17 +20,17 @@ export default function Footer() {
       </div>
 
       <div className="site-shell relative z-10">
-        <div className="grid gap-6 md:grid-cols-4 mb-16">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4 mb-16">
           <div className="md:col-span-2 space-y-4 rounded-xl bg-[rgba(229,227,211,0.80)] p-10 backdrop-blur-[20px]">
             <span className="font-black text-2xl tracking-tight text-slate-900">{siteConfig.name}</span>
             <p className="text-slate-500 font-medium max-w-sm">
-              Интеллектуальные автономные агенты для бизнеса ВКонтакте. Автоматизируйте продажи и работу с клиентами с помощью лучших AI моделей.
+              Интеллектуальные автономные агенты для бизнеса. Автоматизируйте продажи и работу с клиентами с помощью лучших AI моделей.
             </p>
           </div>
 
           <div className="rounded-xl bg-[rgba(229,227,211,0.80)] p-10 backdrop-blur-[20px]">
             <h4 className="mb-4 text-center text-sm font-bold uppercase tracking-widest text-slate-900">Отзывы о нас</h4>
-            <div className="flex flex-nowrap items-center justify-center gap-4">
+            <div className="flex flex-wrap items-center justify-center gap-4">
               <a
                 href="https://www.fl.ru/users/levin-am2/portfolio/"
                 target="_blank"
@@ -34,6 +39,24 @@ export default function Footer() {
                 className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg transition-transform duration-200 hover:scale-105 sm:h-14 sm:w-14"
               >
                 <img src="/files/freelance_logo/fl.png" alt="FL.ru" className="h-full w-full object-contain" loading="lazy" decoding="async" />
+              </a>
+              <a
+                href="https://freelance.ru/levinaleksey"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Профиль на Freelance.ru"
+                className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full transition-transform duration-200 hover:scale-105 sm:h-14 sm:w-14"
+              >
+                <img src="/files/freelance.jpg" alt="" className="h-full w-full rounded-full object-cover" loading="lazy" decoding="async" />
+              </a>
+              <a
+                href="https://kwork.ru/user/levin-am"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Профиль на Kwork"
+                className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full transition-transform duration-200 hover:scale-105 sm:h-14 sm:w-14"
+              >
+                <img src="/files/kwork1.png" alt="" className="h-full w-full rounded-full object-cover" loading="lazy" decoding="async" />
               </a>
               {/* <a
                 href="https://profi.ru/profile/LevinAM14"
@@ -51,36 +74,21 @@ export default function Footer() {
           </div>
 
           <div className="rounded-xl bg-[rgba(229,227,211,0.80)] p-10 backdrop-blur-[20px]">
-            <h4 className="font-bold text-slate-900 mb-4 uppercase tracking-widest text-sm">Связь</h4>
-            <ul className="space-y-3">
-              <li>
-                <a
-                  href={`mailto:${siteConfig.contact.email}`}
-                  className="text-slate-500 hover:text-blue-600 font-medium transition-colors"
-                >
-                  Email
-                </a>
-              </li>
-              <li>
-                <a
-                  href={siteConfig.social.vk}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-slate-500 hover:text-blue-600 font-medium transition-colors"
-                >
-                  VK
-                </a>
-              </li>
-              <li>
-                <a
-                  href={siteConfig.social.telegram}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-slate-500 hover:text-blue-600 font-medium transition-colors"
-                >
-                  Telegram
-                </a>
-              </li>
+            <h4 className="mb-4 text-center text-sm font-bold uppercase tracking-widest text-slate-900">Связь</h4>
+            <ul className="flex flex-wrap items-center justify-center gap-4">
+              {socialLinks.map((link) => (
+                <li key={link.name}>
+                  <a
+                    href={link.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={link.name}
+                    className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full transition-transform duration-200 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 sm:h-14 sm:w-14"
+                  >
+                    <img src={link.image} alt="" className="h-full w-full object-contain" loading="lazy" decoding="async" />
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

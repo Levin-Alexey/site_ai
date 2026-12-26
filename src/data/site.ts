@@ -6,7 +6,8 @@ export const siteConfig = {
     phone: "+7 (905) 502-34-44",
   },
   social: {
-    vk: "https://vk.com/levin_am",
-    telegram: "tg://resolve?domain=levinmsk"
+    vk: "https://vk.ru/levin_am",
+    telegram: "https://t.me/easycode_blog",
+    youtube: "https://www.youtube.com/@easy-Code"
   }
 };
