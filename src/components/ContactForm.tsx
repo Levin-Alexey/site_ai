@@ -153,35 +153,50 @@ export default function ContactForm() {
                 <p className="text-sm text-red-600 font-medium">{submitError}</p>
               )}
 
-              <button
-                type="submit"
-                disabled={isSubmitting}
-                className="w-full flex items-center justify-center gap-2 bg-slate-900 hover:bg-indigo-600 disabled:bg-slate-500 text-white font-semibold py-4 px-8 rounded-xl transition-colors shadow-lg"
-              >
-                {isSubmitting ? 'Отправляем...' : 'Получить расчет стоимости'}
-                <SendHorizontal size={18} />
-              </button>
-              <p className="text-xs text-center text-slate-500">
-                Примерное время ответа: 2 часа в рабочее время.
-              </p>
-              <p className="text-xs text-center leading-relaxed text-slate-500">
-                Отправляя форму и сообщение, Вы соглашаетесь с{' '}
+              <div className="space-y-4">
+                <div className="flex items-start gap-3 text-xs leading-relaxed text-slate-500">
+                  <input
+                    id="personal-data-agreement"
+                    type="checkbox"
+                    required
+                    aria-describedby="personal-data-documents"
+                    className="mt-0.5 h-5 w-5 shrink-0 rounded border-slate-300 text-indigo-600 focus:ring-indigo-600"
+                  />
+                  <div>
+                    <label htmlFor="personal-data-agreement" className="cursor-pointer">
+                      Отправляя форму и сообщение, Вы соглашаетесь с
+                    </label>{' '}
+                    <span id="personal-data-documents">
+                      <button
+                        type="button"
+                        className="text-indigo-700 underline underline-offset-2 hover:text-indigo-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                        onClick={() => openDocument('Политика обработки персональных данных')}
+                      >
+                        Политикой обработки персональных данных
+                      </button>
+                      {' '}и{' '}
+                      <button
+                        type="button"
+                        className="text-indigo-700 underline underline-offset-2 hover:text-indigo-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+                        onClick={() => openDocument('Согласие на обработку персональных данных')}
+                      >
+                        Согласием на обработку персональных данных
+                      </button>.
+                    </span>
+                  </div>
+                </div>
                 <button
-                  type="button"
-                  className="text-indigo-700 underline underline-offset-2 hover:text-indigo-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-                  onClick={() => openDocument('Политика обработки персональных данных')}
+                  type="submit"
+                  disabled={isSubmitting}
+                  className="w-full flex items-center justify-center gap-2 bg-slate-900 hover:bg-indigo-600 disabled:bg-slate-500 text-white font-semibold py-4 px-8 rounded-xl transition-colors shadow-lg"
                 >
-                  Политикой обработки персональных данных
+                  {isSubmitting ? 'Отправляем...' : 'Получить расчет стоимости'}
+                  <SendHorizontal size={18} />
                 </button>
-                {' '}и{' '}
-                <button
-                  type="button"
-                  className="text-indigo-700 underline underline-offset-2 hover:text-indigo-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-                  onClick={() => openDocument('Согласие на обработку персональных данных')}
-                >
-                  Согласием на обработку персональных данных
-                </button>.
-              </p>
+                <p className="text-xs text-center text-slate-500">
+                  Примерное время ответа: 2 часа в рабочее время.
+                </p>
+              </div>
             </form>
           )}
           <dialog
